@@ -1,0 +1,14 @@
+package programming_elements;
+import java.util.Scanner;
+public class Handshakes
+{
+    public static void main(String[] args)
+    {
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter number of students: ");
+        int students = input.nextInt();
+        int maxHandshakes = (students * (students - 1)) / 2;
+        System.out.println("The maximum number of possible handshakes is " + maxHandshakes);
+        input.close();
+    }
+}
