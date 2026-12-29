@@ -2,7 +2,7 @@ package programming_leveltwo;
 
 import java.util.Scanner;
 
-public class QuotientRemainder
+public class QuotientReminder
 {
     public static void main(String[] args)
     {

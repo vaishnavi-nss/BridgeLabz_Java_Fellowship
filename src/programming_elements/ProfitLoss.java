@@ -1,5 +1,5 @@
 package programming_elements;
-public class ProfitAndLoss
+public class ProfitLoss
 {
     public static void main(String[] args)
     {
